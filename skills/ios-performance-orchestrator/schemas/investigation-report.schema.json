@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IOSPerformanceInvestigationReport",
+  "type": "object",
+  "properties": {
+    "module": {
+      "type": "string"
+    },
+    "observation": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "proof_plan": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "fix_plan": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "validation": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "module",
+    "observation",
+    "hypotheses",
+    "proof_plan",
+    "fix_plan",
+    "validation",
+    "risks"
+  ]
+}
